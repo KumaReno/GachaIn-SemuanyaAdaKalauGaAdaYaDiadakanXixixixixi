@@ -1,148 +1,138 @@
-
-
 import { StyleSheet } from "react-native";
 
 export const colors = {
-  bg: "#0a0a0a",
-  bgCard: "#111111",
-  bgCard2: "#1a1a1a",
-  accent: "#dcfe00",       // neon yellow-green khas ZZZ
-  textPrimary: "#ffffff",
-  textSecondary: "#888888",
-  border: "#2a2a2a",
-  borderAccent: "#dcfe00",
+  // Warm parchment / storybook cream surfaces (Petit Planet Day)
+  bg: "#F3EEDF",
+  bgWarm: "#EAE2CC",
+  bgCard: "#FAF6EA",
+  bgCard2: "#EFE8D5",
+  bgCardWhite: "#FFFDF7",
+
+  // Dark espresso / cocoa header & primary ink
+  espresso: "#2E2722",
+  espressoSoft: "#4A3F37",
+
+  // Starry cosmic night sky (Petit Planet Night)
+  nightTop: "#162B56",
+  nightMid: "#264B8C",
+  nightSoft: "#3B6CB0",
+
+  // Signature accents
+  accent: "#F6CF50",
+  accentSoft: "#FCE89C",
+  accentDark: "#D6A324",
+  teal: "#457D89",
+  tealSoft: "#E1F0F2",
+  meadow: "#8BC6A5",
+  meadowSoft: "#E5F5EC",
+  coral: "#E47B56",
+  coralSoft: "#FBEBE4",
+
+  // Text & borders
+  textPrimary: "#2E2722",
+  textSecondary: "#7A6F62",
+  textOnNight: "#FFF9E8",
+  textNightMuted: "#C5D7F2",
+  border: "#DED4BA",
+  borderLight: "#F0E9D6",
+  borderAccent: "#D6A324",
+
+  // Semantic feedback
+  successBg: "#E4F4EA",
+  successBorder: "#78B892",
+  successText: "#1E5938",
+  errorBg: "#FCECE8",
+  errorBorder: "#DF8A79",
+  errorText: "#8C2D1E",
+  warningBg: "#FFF5D6",
+  warningBorder: "#E0B446",
+  warningText: "#6E4A00",
 };
 
 export const rarityColors = {
   SSR: {
-    bg: "#1a1500",
-    border: "#ffd700",
-    text: "#ffd700",
-    badge: "#ffd700",
-    badgeText: "#000000",
-    glow: "#ffd70040",
+    bg: "#FFF6D6",
+    border: "#E5B437",
+    text: "#6E4A00",
+    badge: "#F6CF50",
+    badgeText: "#2E2722",
+    glow: "#F6CF5040",
   },
   SR: {
-    bg: "#160a1e",
-    border: "#c77dff",
-    text: "#c77dff",
-    badge: "#c77dff",
-    badgeText: "#000000",
-    glow: "#c77dff40",
+    bg: "#F4EEFF",
+    border: "#AB86DE",
+    text: "#523280",
+    badge: "#DEC9FC",
+    badgeText: "#2E1C47",
+    glow: "#AB86DE40",
   },
   R: {
-    bg: "#001a20",
-    border: "#4cc9f0",
-    text: "#4cc9f0",
-    badge: "#4cc9f0",
-    badgeText: "#000000",
-    glow: "#4cc9f040",
+    bg: "#E7F4F7",
+    border: "#68B2C4",
+    text: "#1F5766",
+    badge: "#BCE5EE",
+    badgeText: "#163B47",
+    glow: "#68B2C440",
   },
 };
 
 export const styles = StyleSheet.create({
-
-  // Layout Utama
   screen: {
     flex: 1,
-    backgroundColor: "#0a0a0a",
+    backgroundColor: colors.bg,
   },
   scrollContent: {
-    paddingBottom: 40,
+    paddingBottom: 44,
   },
-
-  // Header Aplikasi
   appHeader: {
-    alignItems: "center",
-    paddingTop: 60,
-    paddingBottom: 24,
-    backgroundColor: "#0a0a0a",
-    borderBottomWidth: 1,
-    borderBottomColor: "#dcfe0030",
+    backgroundColor: colors.espresso,
+    paddingBottom: 20,
+    borderBottomLeftRadius: 28,
+    borderBottomRightRadius: 28,
   },
   appTitle: {
-    fontSize: 34,
-    fontWeight: "bold",
-    color: "#dcfe00",
-    letterSpacing: 4,
+    fontSize: 28,
+    fontWeight: "900",
+    color: colors.accent,
+    letterSpacing: 2,
   },
   appSubtitle: {
     fontSize: 11,
-    color: "#888888",
+    color: "#E8DFC8",
     marginTop: 6,
-    letterSpacing: 3,
+    letterSpacing: 1.5,
+    fontWeight: "700",
   },
-
-  // Banner Header (persegi panjang)
-  bannerHeader: {
-    marginHorizontal: 16,
-    marginTop: 24,
-    marginBottom: 12,
-    borderRadius: 4,
-    padding: 20,
-    alignItems: "center",
-    borderWidth: 1,
-    borderColor: "#2a2a2a",
-    backgroundColor: "#111111",
-  },
-  bannerEmoji: {
-    fontSize: 40,
-    marginBottom: 8,
-  },
-  bannerTitle: {
-    fontSize: 20,
-    fontWeight: "bold",
-    color: "#ffffff",
-    letterSpacing: 2,
-  },
-  bannerSubtitle: {
-    fontSize: 12,
-    color: "#888888",
-    marginTop: 4,
-    letterSpacing: 1,
-  },
-  bannerStats: {
-    flexDirection: "row",
-    marginTop: 14,
-    gap: 16,
-    borderTopWidth: 1,
-    borderTopColor: "#2a2a2a",
-    paddingTop: 12,
-    width: "100%",
-    justifyContent: "center",
-  },
-  bannerStatText: {
-    color: "#888888",
-    fontSize: 12,
-    letterSpacing: 1,
-  },
-
-  // Rarity Section Label
   rarityLabel: {
     marginHorizontal: 16,
-    marginTop: 16,
+    marginTop: 14,
     marginBottom: 8,
     fontSize: 11,
-    fontWeight: "bold",
-    color: "#444444",
-    letterSpacing: 2,
+    fontWeight: "900",
+    color: colors.textSecondary,
+    letterSpacing: 1.5,
   },
-
-  // Item Card
   itemCard: {
-    marginHorizontal: 16,
-    marginBottom: 8,
-    borderRadius: 4,
-    borderWidth: 1,
+    marginHorizontal: 14,
+    marginBottom: 10,
+    borderRadius: 20,
+    borderWidth: 1.5,
     flexDirection: "row",
     alignItems: "center",
     padding: 12,
   },
+  itemImageFrame: {
+    padding: 3,
+    borderRadius: 16,
+    backgroundColor: colors.bgCardWhite,
+    borderWidth: 1,
+    borderColor: colors.borderLight,
+  },
   itemImage: {
-    width: 64,
-    height: 64,
-    borderRadius: 4,
-    backgroundColor: "#1a1a1a",
+    width: 62,
+    height: 62,
+    borderRadius: 12,
+    backgroundColor: colors.bgCard2,
   },
   itemInfo: {
     flex: 1,
@@ -150,33 +140,30 @@ export const styles = StyleSheet.create({
   },
   itemName: {
     fontSize: 15,
-    fontWeight: "bold",
-    marginBottom: 4,
-    letterSpacing: 0.5,
+    fontWeight: "800",
+    marginBottom: 3,
   },
   itemDescription: {
     fontSize: 12,
-    color: "#888888",
+    color: colors.textSecondary,
     lineHeight: 17,
   },
   rarityBadge: {
-    paddingHorizontal: 8,
-    paddingVertical: 3,
-    borderRadius: 2,
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 999,
     alignSelf: "flex-start",
-    marginTop: 6,
+    marginTop: 7,
   },
   rarityBadgeText: {
     fontSize: 10,
-    fontWeight: "bold",
-    letterSpacing: 1,
+    fontWeight: "900",
+    letterSpacing: 0.8,
   },
-
-  // Divider antar banner
   divider: {
     height: 1,
-    backgroundColor: "#1a1a1a",
-    marginHorizontal: 16,
-    marginTop: 28,
+    backgroundColor: colors.border,
+    marginHorizontal: 20,
+    marginTop: 22,
   },
 });

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369696384102",
+    "project_id": "gachaapp-aa19b",
+    "storage_bucket": "gachaapp-aa19b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369696384102:android:0ec7bd65b0d90dbe52b9a7",
+        "android_client_info": {
+          "package_name": "com.kumanikko.gachaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdwKsJT8b9PUa97xaoWhjsizmwF_AOkxI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
